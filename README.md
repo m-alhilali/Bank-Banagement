@@ -1,9 +1,14 @@
-# 🏦 Bank Management System
+# 🏦 Bank Management System (Console Application)
+
+![Language](https://img.shields.io/badge/language-C++-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Platform](https://img.shields.io/badge/platform-Console-lightgrey.svg)
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio%202022-purple.svg)
+
 A Bank Management System built with C++ using Object-Oriented Programming (OOP) principles.
 This project provides functionalities to manage clients, users, transactions, login records, and currency exchange operations.
 
 ## 📌 Features
-- **Show client list
 - **Client Management** – Add, update, delete, and view client information.
 - **User Management** – Manage bank staff and administrators.
 - **Transactions** – Deposit, withdraw, and transfer funds between accounts.
